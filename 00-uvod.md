@@ -54,7 +54,7 @@ Vzorec na výpočet podielovej odmeny v § 4 ods. 2 je v Slov-Lexe publikovaný 
 
 ## Metóda
 
-Doslovné znenie predpisu bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a jeho zhoda so zdrojom je overovaná automaticky (SHA-256 stiahnutého HTML je uvedený v `sources/verification.json`). Výklad vychádza zo samotného textu vyhlášky, jej systematiky, poznámok pod čiarou a z ustanovení zákona č. 382/2004 Z. z., ktorý vyhláška vykonáva, bez využitia komerčných právnych databáz. **Judikatúra nie je súčasťou tejto verzie komentára.** Iné predpisy sa spomínajú len v rozsahu, v akom ich uvádza zdroj. Príklady sú fiktívne.
+Doslovné znenie predpisu bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a jeho zhoda so zdrojom je overovaná automaticky (SHA-256 stiahnutého HTML je uvedený v `sources/verification.json`). Výklad vychádza zo samotného textu vyhlášky, jej systematiky, poznámok pod čiarou a z ustanovení zákona č. 382/2004 Z. z., ktorý vyhláška vykonáva, bez využitia komerčných právnych databáz. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).** Iné predpisy sa spomínajú len v rozsahu, v akom ich uvádza zdroj. Príklady sú fiktívne.
 
 ## Licencia a výhrada
 

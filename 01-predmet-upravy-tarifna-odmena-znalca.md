@@ -52,6 +52,13 @@ Odsek 2 vylučuje súbeh hodinovej odmeny s paušálnou alebo podielovou odmenou
 
 Príklad: Znalec z odboru, na ktorý sa nevzťahuje § 6 ods. 1, venuje vypracovaniu posudku 7 hodín a 10 minút. Hodinová odmena je 8 × 13,28 eura, t. j. 106,24 eura; za prevzatie spisu mu popri tom patrí paušál 19,92 eura podľa § 5 písm. b), ale hodiny strávené prvotným oboznámením sa so spisom už do hodinovej odmeny nezapočíta.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Obo/8/2016](https://www.nsud.sk/data/att/0db/659907.80e6f2.pdf) — 28. 4. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Obo-8-2016.md)
+  > „Tarifná odmena znalca pozostáva z hodinovej, podielovej a paušálnej odmeny (§§ 3 až 5 vyhlášky č. 491/2004 Z. z.).“
+  >
+  > „Súd by mal preto jednotlivé úkony znaleckej činnosti, za ktoré znalec žiada priznať hodinovú odmenu, posúdiť aj z hľadiska ich časovej primeranosti.“
+
 ### § 4 — Podielová odmena
 
 **Znenie predpisu:**

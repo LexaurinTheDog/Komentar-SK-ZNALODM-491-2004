@@ -24,7 +24,11 @@ Prehľad kapitol je v [INDEX.md](INDEX.md). Systematika vyhlášky, splnomocneni
 
 ## Metóda
 
-Doslovné znenie predpisu bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (konsolidované znenie, verzia 20180801) a jeho zhoda so zdrojom je overovaná automaticky; poznámky pod čiarou sa uvádzajú tak, ako ich obsahuje zdroj. Vzorec na výpočet podielovej odmeny v § 4 ods. 2 je v Slov-Lexe publikovaný ako obrázok; doslovné znenie obsahuje len jeho textovú časť a komentár vzorec nereprodukuje. Výklad vychádza zo samotného textu vyhlášky, jej systematiky, poznámok pod čiarou a z ustanovení zákona č. 382/2004 Z. z., ktorý vyhláška vykonáva, bez využitia komerčných právnych databáz. **Judikatúra nie je súčasťou tejto verzie komentára.** Iné predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zdroj. Príklady v komentári sú fiktívne.
+Doslovné znenie predpisu bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (konsolidované znenie, verzia 20180801) a jeho zhoda so zdrojom je overovaná automaticky; poznámky pod čiarou sa uvádzajú tak, ako ich obsahuje zdroj. Vzorec na výpočet podielovej odmeny v § 4 ods. 2 je v Slov-Lexe publikovaný ako obrázok; doslovné znenie obsahuje len jeho textovú časť a komentár vzorec nereprodukuje. Výklad vychádza zo samotného textu vyhlášky, jej systematiky, poznámok pod čiarou a z ustanovení zákona č. 382/2004 Z. z., ktorý vyhláška vykonáva, bez využitia komerčných právnych databáz. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).** Iné predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zdroj. Príklady v komentári sú fiktívne.
+
+## Judikatúra
+
+Ku komentovaným ustanoveniam je doplnený výber judikatúry z miestnych zdrojov (rozhodnutia Najvyššieho súdu SR a Najvyššieho správneho súdu SR): spisová značka, dátum, odkaz na plný text a doslovná citácia z odôvodnenia. Prehľad všetkých citovaných rozhodnutí: [judikatura/README.md](judikatura/README.md). Právne zásady a judikatúrne tézy podľa ustanovení: [ZASADY.md](ZASADY.md).
 
 ## Licencia a výhrada
 
