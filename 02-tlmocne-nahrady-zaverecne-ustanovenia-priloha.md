@@ -30,6 +30,10 @@ Odsek 3 odkazuje na prílohu, ktorá obsahuje zoznam európskych jazykov. Zoznam
 
 Príklad: Tlmočník tlmočí na polícii výsluch medzi slovenčinou a arabčinou 2 hodiny a 5 minút. Tarifná odmena je 3 × 23,24 eura, t. j. 69,72 eura; pri tlmočení medzi nemčinou a angličtinou by sa za rovnaký čas uplatnila sadzba podľa písm. d).
 
+**Tlmočenie v oboch smeroch počas jednej hodiny (ods. 1 písm. b).** Pri výsluchu svedka 4. septembra 2014 tlmočník tlmočil z nemčiny do slovenčiny a naopak od 11. do 12. hodiny. Krajský súd priznal vyúčtovaných 19,92 eura. Podľa vtedajšej tarify išlo o jednu hodinovú odmenu za celý úkon, hoci sa tlmočilo v oboch smeroch.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 19. 9. 2014, [24Cb/183/1995](https://obcan.justice.sk/content/public/item/3b2a4a89-92dc-4522-bbb5-73fc8b3c63f1), ECLI:SK:KSBA:2014:1095899842.27.*
+
 ### § 9
 
 **Znenie predpisu:**
